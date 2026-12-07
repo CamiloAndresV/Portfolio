@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Camilo Andrés Ospina, desarrollador de software.">
+    <title>Camilo Andrés Ospina | Desarrollador de Software</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header sticky-top px-3 pt-3">
+        <nav class="navbar navbar-dark navbar-expand-lg floating-nav mx-auto px-3 px-lg-4 py-2" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center" href="#inicio" aria-label="Ir al inicio">
+                <img src="assets/img/firma.png" alt="Camilo Andrés Ospina" class="brand-signature">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav align-items-lg-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-contact-pill px-3 py-1" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container hero-section" id="inicio" aria-labelledby="hero-title">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <span class="badge rounded-pill status-badge px-3 py-2 mb-3">
+                        Disponible para trabajar
+                    </span>
+                    <h1 class="hero-title mb-3" id="hero-title">Hola, soy Camilo</h1>
+                    <p class="hero-description mb-4">
+                        Construyo productos de valor pensando siempre en el usuario final.
+                    </p>
+
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-4">
+                        <a href="assets/docs/CVCamiloOspina.pdf" download class="btn btn-cv">
+                            Descargar CV
+                        </a>
+                        <a href="https://github.com/CamiloAndresV" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub">
+                            <i class="bi bi-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/camilo-andres-ospina-villa-tech-backend-software-developer"
+                            target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                    <img src="assets/img/hero.jpg" alt="Retrato ilustrado de Camilo Andrés"
+                        class="hero-avatar" width="320" height="320">
+                </div>
+            </div>
+
+            <div class="metrics-card p-4 p-md-5">
+                <div class="row g-4 text-center text-md-start">
+                    <div class="col-6 col-md-3">
+                        <div class="metric-item">
+                            <h2 class="metric-value">4+</h2>
+                            <p class="metric-label">Proyectos destacados</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Java · Python</h2>
+                            <p class="metric-label">Stack principal</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Medellín</h2>
+                            <p class="metric-label">Colombia · Híbrido</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Backend + IA</h2>
+                            <p class="metric-label">Enfoque actual</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stack-strip py-3" aria-label="Tecnologías principales">
+            <div class="container stack-list">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>PostgreSQL</span>
+                <span>Docker</span>
+                <span>Git</span>
+                <span>Google Cloud</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
