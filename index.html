@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Camilo Andrés Ospina, desarrollador de software.">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <title>Camilo Andrés Ospina | Desarrollador de Software</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/img-auto-parallax-cdn@0.1/dist/define.mjs"></script>
+</head>
+<body>
+    <header class="site-header sticky-top px-3 pt-3">
+        <nav class="navbar navbar-dark navbar-expand-lg floating-nav mx-auto px-3 px-lg-4 py-2" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center" href="#inicio" aria-label="Ir al inicio">
+                <img src="assets/img/firma.png" alt="Camilo Andrés Ospina" class="brand-signature">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#experiencia">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#educacion">Educación</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container hero-section" id="inicio" aria-labelledby="hero-title">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <span class="badge rounded-pill status-badge px-3 py-2 mb-3">
+                        Disponible para trabajar
+                    </span>
+                    <h1 class="hero-title mb-3" id="hero-title">Hola, soy Camilo</h1>
+                    <p class="hero-description mb-4">
+                        Desarrollo soluciones de software enfocadas en resolver problemas reales, combinando lógica, tecnología y atención a las necesidades del usuario.
+                    </p>
+
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-4">
+                        <div class="dropdown cv-dropdown">
+                            <button type="button" class="btn btn-cv dropdown-toggle" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Descargar CV
+                            </button>
+                            <ul class="dropdown-menu cv-dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="assets/docs/CVCamiloOspina.pdf"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <i class="bi bi-eye" aria-hidden="true"></i>
+                                        Ver en el navegador
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="assets/docs/CVCamiloOspina.pdf" download>
+                                        <i class="bi bi-download" aria-hidden="true"></i>
+                                        Descargar PDF
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://github.com/CamiloAndresV" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub">
+                            <i class="bi bi-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/camilo-andres-ospina-villa-tech-backend-software-developer"
+                            target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                        <img-auto-parallax src="/assets/img/hero.jpg" alt="Retrato ilustrado de Camilo Andrés" class="hero-avatar"></img-auto-parallax>
+                </div>
+            </div>
+
+            <div class="metrics-card p-4 p-md-5">
+                <div class="row g-4 text-center text-md-start">
+                    <div class="col-6 col-md-3 block-item">
+                        <div class="metric-item">
+                            <h2 class="metric-value">4+</h2>
+                            <p class="metric-label">Proyectos destacados</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 block-item visible">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Java · Python</h2>
+                            <p class="metric-label">Stack principal</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 block-item">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Medellín</h2>
+                            <p class="metric-label">Colombia · Híbrido</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 block-item visible">
+                        <div class="metric-item">
+                            <h2 class="metric-value">Backend + IA</h2>
+                            <p class="metric-label">Enfoque actual</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stack-strip py-3" aria-label="Tecnologías principales">
+            <div class="stack-carousel" role="group" aria-label="Carrusel automático de tecnologías"
+                tabindex="0">
+                <div class="stack-track">
+                    <ul class="stack-group">
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>Java</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>Spring Boot</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>Python</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>FastAPI</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>PostgreSQL</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitkraken/gitkraken-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>GitKraken</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>Git</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="" aria-hidden="true" width="32" height="32">
+                            <span>Google Cloud</span>
+                        </li>
+                    </ul>
+                    <ul class="stack-group" aria-hidden="true">
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" width="32" height="32">
+                            <span>Java</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="" width="32" height="32">
+                            <span>Spring Boot</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" width="32" height="32">
+                            <span>Python</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="" width="32" height="32">
+                            <span>FastAPI</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" width="32" height="32">
+                            <span>PostgreSQL</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitkraken/gitkraken-original.svg" alt="" width="32" height="32">
+                            <span>GitKraken</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" width="32" height="32">
+                            <span>Git</span>
+                        </li>
+                        <li class="stack-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="" width="32" height="32">
+                            <span>Google Cloud</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="container projects-section" id="proyectos" aria-labelledby="projects-title">
+            <h2 class="section-title" id="projects-title">Proyectos</h2>
+
+            <div class="project-list">
+                <article class="project-card">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">TcnoCenter</h3>
+                            <p class="project-summary">
+                                Tienda en línea de dispositivos móviles, con catálogo organizado, filtros y panel administrativo.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>La tienda solo tenía un catálogo en PDF, difícil de consultar y sin una página estructurada para explorar sus productos.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Facilitar la compra, organizar la información de los productos y dar mayor visibilidad a la marca.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://lauragarciaangel.github.io/Tcnocenter-frontend/src/html/index.html"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver demo <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                                <a class="btn project-link" href="https://github.com/LauraGarciaAngel/Tcnocenter-frontend/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/tcno1.png|assets/img/tcno2.png"
+                                data-project-name="TecnoCenter">
+                                <img class="project-image" src="assets/img/tcno1.png"
+                                    alt="Captura de pantalla de la tienda TecnoCenter" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>Java 21</li>
+                                <li>Spring Boot</li>
+                                <li>PostgreSQL</li>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card project-card-reverse">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Learning Zone</h3>
+                            <p class="project-summary">
+                                Plataforma educativa para estudiantes de los grados 10.º y 11.º
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>Los estudiantes tenían acceso limitado a contenidos básicos del área de tecnología y a recursos actualizados.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Apoyar el aprendizaje con clases interactivas, actividades autoevaluadas y facilitar la enseñanza.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://github.com/CJE-TECHNOLOGIES-SAS/learning-zone"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/learn1.png|assets/img/learn2.png"
+                                data-project-name="Learning Zone">
+                                <img class="project-image" src="assets/img/learn1.png"
+                                    alt="Captura de pantalla de Learning Zone" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Python</li>
+                                <li>FastAPI</li>
+                                <li>MySQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Scanner Connector Polihc</h3>
+                            <p class="project-summary">
+                                Servicio backend que conecta escáneres de impresora y digitaliza documentos para su consulta.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>La documentación física ocupaba espacio y era difícil de organizar y encontrar.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Digitalizar y centralizar documentos para facilitar su búsqueda, organización y acceso.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://github.com/CamiloAndresV/scanner_connector_polihc_basic"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/poli1.png|assets/img/poli2.png"
+                                data-project-name="Scanner Connector PoliHC">
+                                <img class="project-image" src="assets/img/poli1.png"
+                                    alt="Captura de pantalla de Scanner Connector PoliHC" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>TWAIN</li>
+                                <li>OCR</li>
+                                <li>Tesseract</li>
+                                <li>Toshiba</li>
+                                <li>Savin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card project-card-reverse">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Colombia en un plato</h3>
+                            <p class="project-summary">
+                                Tienda en línea de platos típicos que destaca la identidad gastronómica de las regiones de Colombia.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>Había pocas opciones en línea para descubrir y comprar platos representativos de la gastronomía colombiana.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Dar visibilidad a los platos tradicionales y ofrecer una experiencia de compra más sencilla.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://camiloandresv.github.io/Hackathon-1/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver demo <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                                <a class="btn project-link" href="https://github.com/CamiloAndresV/Hackathon-1"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/col1.png|assets/img/col2.png"
+                                data-project-name="Colombia en un plato">
+                                <img class="project-image" src="assets/img/col1.png"
+                                    alt="Captura de pantalla de Colombia en un plato" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="container about-section" id="sobre-mi" aria-labelledby="about-title">
+            <h2 class="section-title" id="about-title">Sobre mí</h2>
+
+            <div class="about-panel">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <div class="about-points">
+                            <article class="about-point">
+                                <h3>El perfil</h3>
+                                <p>Me apasiona transformar problemas complejos en soluciones digitales robustas y eficientes, integrando bases de datos relacionales, APIs REST y servicios en la nube.</p>
+                            </article>
+                            <article class="about-point">
+                                <h3>El enfoque</h3>
+                                <p>Priorizo entender la lógica de fondo antes de escribir código, aplicando buenas prácticas, arquitectura limpia y refactorización continua para que cada solución sea fácil de mantener. Disfruto el trabajo colaborativo, la comunicación directa y el aprendizaje constante frente a nuevos retos técnicos.</p>
+                            </article>
+                            <article class="about-point">
+                                <h3>Más allá del código</h3>
+                                <p>Fuera de la pantalla, me gusta explorar nuevas rutas sobre dos ruedas, jugar microfútbol y compartir tiempo con mi familia. Estas actividades refuerzan mi disciplina, paciencia y el trabajo en equipo que llevo a cada proyecto de software.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="profile-card-shell">
+                            <article class="profile-card" aria-label="Tarjeta de perfil profesional">
+                                <header class="profile-card-header">
+                                    <span>Perfil profesional</span>
+                                    <span class="profile-card-id">DEV · 2026</span>
+                                </header>
+
+                                <div class="profile-card-body">
+                                    <img class="profile-photo" src="assets/img/sobremi.jpg"
+                                        alt="Retrato ilustrado de Camilo Andrés" loading="lazy">
+
+                                    <dl class="profile-details">
+                                        <div>
+                                            <dt>Nombre</dt>
+                                            <dd>Camilo Andrés Ospina</dd>
+                                        </div>
+                                        <div>
+                                            <dt>Rol</dt>
+                                            <dd>Desarrollador Full Stack</dd>
+                                        </div>
+                                        <div>
+                                            <dt>Idiomas</dt>
+                                            <dd>Español · Inglés A2</dd>
+                                        </div>
+                                        <div>
+                                            <dt>Aprendiendo</dt>
+                                            <dd>Inteligencia artificial · Kotlin</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+
+                                <footer class="profile-card-footer">
+                                    <span>Medellín, Colombia</span>
+                                    <a href="https://github.com/CamiloAndresV" target="_blank"
+                                        rel="noopener noreferrer" aria-label="Perfil de Camilo en GitHub">
+                                        <i class="bi bi-github" aria-hidden="true"></i>
+                                        github.com/CamiloAndresV
+                                    </a>
+                                </footer>
+                            </article>
+                        </div>
+
+                        <div class="about-stack">
+                            <h3>Stack</h3>
+                            <ul class="about-stack-grid" aria-label="Tecnologías principales">
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>HTML</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>CSS</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>Java</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>Spring Boot</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitkraken/gitkraken-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>GitKraken</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>Git</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                        alt="" aria-hidden="true" loading="lazy">
+                                    <span>GitHub</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                                        alt="JavaScript" aria-hidden="true" loading="lazy">
+                                    <span>JavaScript</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                        alt="Python" aria-hidden="true" loading="lazy">
+                                    <span>Python</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"
+                                        alt="Flask" aria-hidden="true" loading="lazy">
+                                    <span>Flask</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
+                                        alt="FastAPI" aria-hidden="true" loading="lazy">
+                                    <span>FastAPI</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                        alt="VS Code" aria-hidden="true" loading="lazy">
+                                    <span>VS Code</span>
+                                </li>
+                                <li>
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
+                                        alt="Google Cloud" aria-hidden="true" loading="lazy">
+                                    <span>Google Cloud</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container experience-section" id="experiencia" aria-labelledby="experience-title">
+            <h2 class="section-title" id="experience-title">Experiencia</h2>
+
+            <div class="experience-panel">
+                <div class="experience-timeline">
+                    <article class="experience-item">
+                        <div class="experience-date">
+                            <strong>2026</strong>
+                            <span><time datetime="2026-03">Mar.</time> – <time datetime="2026-05">May.</time></span>
+                        </div>
+
+                        <div class="experience-track" aria-hidden="true">
+                            <span class="experience-marker">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
+                                    alt="" width="24" height="24">
+                            </span>
+                        </div>
+
+                        <div class="experience-card">
+                            <header class="experience-header">
+                                <div>
+                                    <h3>Desarrollador backend</h3>
+                                    <p class="experience-company">Policlínico Sur · Híbrido</p>
+                                </div>
+                                <span class="experience-contract">Contrato temporal · 3 meses</span>
+                            </header>
+
+                            <p class="experience-location">
+                                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                                Caldas, Antioquia, Colombia
+                            </p>
+
+                            <div class="experience-details">
+                                <div class="experience-description">
+                                    <h4>Descripción</h4>
+                                    <p>Continuidad en el sistema de gestión documental para procesar documentos escaneados y facilitar la extracción de datos clínicos.</p>
+
+                                    <h4 class="experience-subheading">Habilidades blandas</h4>
+                                    <ul class="experience-tags">
+                                        <li>Comunicación efectiva</li>
+                                        <li>Gestión del tiempo</li>
+                                        <li>Proactividad</li>
+                                    </ul>
+                                </div>
+
+                                <div class="experience-achievements">
+                                    <h4>Aporte destacado</h4>
+                                    <ul>
+                                        <li>Implementé correcciones y realicé pruebas funcionales al flujo de extracción de información de pacientes, teniendo en cuenta temas de seguridad y privacidad de los datos.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="experience-item">
+                        <div class="experience-date">
+                            <strong>2025–2026</strong>
+                            <span><time datetime="2025-09">Sept. 2025</time> – <time datetime="2026-03">Mar. 2026</time></span>
+                        </div>
+
+                        <div class="experience-track" aria-hidden="true">
+                            <span class="experience-marker">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                    alt="" width="24" height="24">
+                            </span>
+                        </div>
+
+                        <div class="experience-card">
+                            <header class="experience-header">
+                                <div>
+                                    <h3>Desarrollador backend</h3>
+                                    <p class="experience-company">Policlínico Sur</p>
+                                </div>
+                                <span class="experience-contract">Contrato de formación · 7 meses</span>
+                            </header>
+
+                            <p class="experience-location">
+                                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                                Sabaneta, Antioquia, Colombia
+                            </p>
+
+                            <div class="experience-details">
+                                <div class="experience-description">
+                                    <h4>Descripción</h4>
+                                    <p>Desarrollo de un sistema de gestión documental para digitalizar y organizar archivos clínicos.</p>
+
+                                    <h4 class="experience-subheading">Habilidades blandas</h4>
+                                    <ul class="experience-tags">
+                                        <li>Trabajo en equipo</li>
+                                        <li>Gestión</li>
+                                        <li>Adaptabilidad</li>
+                                    </ul>
+                                </div>
+
+                                <div class="experience-achievements">
+                                    <h4>Aporte destacado</h4>
+                                    <ul>
+                                        <li>Diseñé e implementé las fases iniciales del proyecto, incluyendo la planificación y el diseño de la arquitectura del sistema; Haciendo pruebas y validacion de herramientas compatibles con las necesidades del proyecto.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container education-section" id="educacion" aria-labelledby="education-title">
+            <h2 class="section-title" id="education-title">Educación</h2>
+
+            <div class="education-panel">
+                <div class="row g-4 g-lg-5">
+                    <div class="col-lg-6 academic-col">
+                        <h3 class="education-column-title">Formación académica</h3>
+
+                        <div class="education-card-list">
+                            <article class="education-card">
+                                <span class="education-icon" aria-hidden="true">
+                                    <i class="bi bi-mortarboard-fill"></i>
+                                </span>
+                                <div class="education-card-content">
+                                    <h4>Tecnólogo en Análisis y Desarrollo de Software</h4>
+                                    <p class="education-provider">SENA · Caldas, Antioquia</p>
+                                    <p class="education-date">
+                                        <time datetime="2024">2024</time> – <time datetime="2026">2026</time>
+                                    </p>
+                                    <span class="education-status">Finalizado</span>
+                                </div>
+                            </article>
+
+                            <article class="education-card">
+                                <span class="education-icon" aria-hidden="true">
+                                    <i class="bi bi-code-slash"></i>
+                                </span>
+                                <div class="education-card-content">
+                                    <h4>Desarrollador Full Stack Java</h4>
+                                    <p class="education-provider">Bootcamp · Generation</p>
+                                    <p class="education-date">
+                                        21 sept. – 17 dic. 2026 · Virtual
+                                    </p>
+                                    <span class="education-status">En curso</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 certification-col">
+                        <h3 class="education-column-title">Cursos y certificaciones</h3>
+
+                        <div class="education-card-list">
+                            <article class="education-card">
+                                <span class="education-icon" aria-hidden="true">
+                                    <i class="bi bi-shield-lock-fill"></i>
+                                </span>
+                                <div class="education-card-content">
+                                    <span class="education-card-title">Curso de apropiación de conceptos de ciberseguridad</span>
+                                    <span class="education-provider">SENA · 2025</span>
+                                    <span class="education-status">Ciberseguridad</span>
+                                </div>
+                            </article>
+                            <article class="education-card">
+                                <span class="education-icon" aria-hidden="true">
+                                    <i class="bi bi-laptop"></i>
+                                </span>
+                                <div class="education-card-content">
+                                    <span class="education-card-title">Curso de soporte y mantenimiento de equipos de cómputo</span>
+                                    <span class="education-provider">SENA · 2025</span>
+                                    <span class="education-status">Computación</span>
+                                </div>
+                            </article>
+                            <article class="education-card">
+                                <span class="education-icon" aria-hidden="true">
+                                    <i class="bi bi-cpu"></i>
+                                </span>
+                                <div class="education-card-content">
+                                    <span class="education-card-title">Curso de metodologia de programación de sistemas informáticos</span>
+                                    <span class="education-provider">SENA · 2025</span>
+                                    <span class="education-status">sistemas informáticos</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container contact-section" id="contacto" aria-labelledby="contact-title">
+            <h2 class="section-title" id="contact-title">Contacto</h2>
+
+            <div class="contact-panel">
+                <p class="contact-eyebrow">Contáctame</p>
+                <h3 class="contact-heading">¡Construyamos algo útil!</h3>
+                <p class="contact-description">
+                    Si tienes una idea en mente, un proyecto colaborativo, quieres charlar o hacer networking,
+                    escríbeme para ponernos en contacto.
+                </p>
+
+                <div class="contact-cards">
+                    <a class="contact-card" href="mailto:camilo.ospina.dev@gmail.com">
+                        <span class="contact-card-icon" aria-hidden="true">
+                            <i class="bi bi-envelope-fill"></i>
+                        </span>
+                        <i class="bi bi-box-arrow-up-right contact-external-icon" aria-hidden="true"></i>
+                        <span class="contact-card-title">Correo</span>
+                        <span class="contact-card-detail">camilo.ospina.dev@gmail.com</span>
+                        <span class="contact-card-note">De carácter laboral</span>
+                    </a>
+
+                    <a class="contact-card"
+                        href="https://www.linkedin.com/in/camilo-andres-ospina-villa-tech-backend-software-developer"
+                        target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon" aria-hidden="true">
+                            <i class="bi bi-linkedin"></i>
+                        </span>
+                        <i class="bi bi-box-arrow-up-right contact-external-icon" aria-hidden="true"></i>
+                        <span class="contact-card-title">LinkedIn</span>
+                        <span class="contact-card-detail">Camilo Andrés</span>
+                        <span class="contact-card-note">Para temas laborales</span>
+                    </a>
+
+                    <a class="contact-card" href="https://github.com/CamiloAndresV"
+                        target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon" aria-hidden="true">
+                            <i class="bi bi-github"></i>
+                        </span>
+                        <i class="bi bi-box-arrow-up-right contact-external-icon" aria-hidden="true"></i>
+                        <span class="contact-card-title">GitHub</span>
+                        <span class="contact-card-detail">CamiloAndresV</span>
+                        <span class="contact-card-note">Mis códigos y proyectos</span>
+                    </a>
+                </div>
+
+                <div class="dropdown cv-dropdown">
+                    <button type="button" class="btn contact-cv-button dropdown-toggle"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-file-earmark-person" aria-hidden="true"></i>
+                        Ver o descargar CV
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end cv-dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="assets/docs/CVCamiloOspina.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-eye" aria-hidden="true"></i>
+                                Ver en el navegador
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="assets/docs/CVCamiloOspina.pdf" download>
+                                <i class="bi bi-download" aria-hidden="true"></i>
+                                Descargar PDF
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="footer-brand-name" href="#inicio">
+                    <img src="assets/img/firma.png" alt="" aria-hidden="true">
+                    <span>Camilo Ospina</span>
+                </a>
+                <p>Desarrollo backend / full-stack · IA · Investigación</p>
+                <p id="footer-name">CAMILO</p>
+            </div>
+
+            <nav class="footer-navigation" aria-label="Navegación del pie de página">
+                <h2 class="footer-heading">Navegación</h2>
+                <ul>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#experiencia">Experiencia</a></li>
+                    <li><a href="#educacion">Educación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-social">
+                <h2 class="footer-heading">Redes</h2>
+                <ul>
+                    <li><a href="https://github.com/CamiloAndresV" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/camilo-andres-ospina-villa-tech-backend-software-developer"
+                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </li>
+                    <li><a href="mailto:camilo.ospina.dev@gmail.com">Correo</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 Camilo Ospina · Medellín</p>
+            <a href="#inicio">Volver arriba <i class="bi bi-chevron-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
