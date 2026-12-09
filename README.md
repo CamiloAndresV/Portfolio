@@ -1,14 +1,35 @@
-# Portafolio Personal - Camilo Andrés Ospina
+# Camilo Andrés Ospina | Portafolio
 
-¡Bienvenido/a a mi repositorio de portafolio personal! Aquí presento una selección de mis proyectos más relevantes, mis habilidades técnicas y mi trayectoria como desarrollador web y de software.
+Portafolio personal de **Camilo Andrés Ospina**, desarrollador de software con enfoque en backend. Aquí puedes conocer mi perfil, experiencia, formación y algunos de los proyectos en los que he trabajado.
 
-🌐 **Demo en vivo:** [...]()
+## Qué encontrarás
 
----
+- Proyectos con enlaces a sus demos y repositorios.
+- Información sobre mi perfil, experiencia y formación.
+- Tecnologías con las que trabajo: Java, Spring Boot, Python, FastAPI, PostgreSQL, Docker y Google Cloud.
+- Formas de contactarme y encontrarme en GitHub y LinkedIn.
 
-## 🛠️ Tecnologías y Herramientas
+## Tecnologías del sitio
 
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), Bootstrap
-- **Herramientas & Despliegue:** Git, GitHub, Formspree, VS Code, vercel
+- HTML5, CSS3 y JavaScript.
+- Bootstrap 5 y Bootstrap Icons.
+- Diseño adaptable a dispositivos móviles.
 
----
+## Demostración desplegada
+
+
+
+## Estructura
+
+```text
+assets/   Imágenes y documentos
+css/      Estilos y variables visuales
+js/       Interacciones del sitio
+index.html
+```
+
+## Contacto
+
+- [GitHub](https://github.com/CamiloAndresV)
+- [LinkedIn](https://www.linkedin.com/in/camilo-andres-ospina-villa-tech-backend-software-developer)
+- [Correo](mailto:camilo.ospina.dev@gmail.com)
