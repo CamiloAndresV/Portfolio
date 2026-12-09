@@ -23,7 +23,8 @@
 }
 
 .floating-nav .nav-link:hover,
-.floating-nav .nav-link:focus-visible {
+.floating-nav .nav-link:focus-visible,
+.floating-nav .nav-link.is-active {
   color: var(--text-highlight);
 }
 
@@ -39,6 +40,11 @@
 .nav-link:focus-visible {
   background-color: var(--bg-accent);
   /* border: 2px solid var(--border-subtle); */
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.floating-nav .nav-link.is-active {
+  background-color: var(--bg-accent);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -1319,6 +1325,10 @@
   .footer-brand {
     grid-column: 1 / -1;
   }
+
+  .about-stack-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
 }
 
 @media (max-width: 575.98px) {

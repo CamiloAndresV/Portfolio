@@ -1,5 +1,42 @@
 const projectGalleries = document.querySelectorAll("[data-image-carousel]");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const navigationItems = Array.from(
+    document.querySelectorAll('.floating-nav .nav-link[href^="#"]'),
+    (link) => ({
+        link,
+        section: document.getElementById(link.getAttribute("href").slice(1)),
+    }),
+).filter((item) => item.section);
+
+if (navigationItems.length > 0) {
+    const header = document.querySelector(".site-header");
+
+    const updateActiveNavigation = () => {
+        const activeLine = window.scrollY + header.getBoundingClientRect().bottom;
+        let activeSection = null;
+
+        navigationItems.forEach(({ section }) => {
+            if (section.getBoundingClientRect().top + window.scrollY <= activeLine) {
+                activeSection = section;
+            }
+        });
+
+        navigationItems.forEach(({ link, section }) => {
+            const isActive = section === activeSection;
+            link.classList.toggle("is-active", isActive);
+
+            if (isActive) {
+                link.setAttribute("aria-current", "location");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+    };
+
+    window.addEventListener("scroll", updateActiveNavigation, { passive: true });
+    window.addEventListener("resize", updateActiveNavigation);
+    updateActiveNavigation();
+}
 
 projectGalleries.forEach((gallery) => {
     const image = gallery.querySelector(".project-image");
