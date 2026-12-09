@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portafolio profesional de Camilo Andrés Ospina, desarrollador de software.">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.png">
     <title>Camilo Andrés Ospina | Desarrollador de Software</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,9 +31,9 @@
 
             <div class="collapse navbar-collapse justify-content-end" id="navMenu">
                 <ul class="navbar-nav align-items-lg-center gap-lg-1">
-                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#experiencia">Experiencia</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#sobre-mi">Sobre mí</a></li>
                     <li class="nav-item"><a class="nav-link px-3 py-1" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 py-1" href="#experiencia">Experiencia</a></li>
                     <li class="nav-item"><a class="nav-link px-3 py-1" href="#educacion">Educación</a></li>
                     <li class="nav-item"><a class="nav-link px-3 py-1" href="#contacto">Contacto</a></li>
                 </ul>
@@ -177,8 +178,203 @@
                 </div>
             </div>
         </section>
+
+        <section class="container projects-section" id="proyectos" aria-labelledby="projects-title">
+            <h2 class="section-title" id="projects-title">Proyectos</h2>
+
+            <div class="project-list">
+                <article class="project-card">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">TcnoCenter</h3>
+                            <p class="project-summary">
+                                Tienda en línea de dispositivos móviles, con catálogo organizado, filtros y panel administrativo.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>La tienda solo tenía un catálogo en PDF, difícil de consultar y sin una página estructurada para explorar sus productos.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Facilitar la compra, organizar la información de los productos y dar mayor visibilidad a la marca.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://lauragarciaangel.github.io/Tcnocenter-frontend/src/html/index.html"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver demo <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                                <a class="btn project-link" href="https://github.com/LauraGarciaAngel/Tcnocenter-frontend/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/tcno1.png|assets/img/tcno2.png"
+                                data-project-name="TecnoCenter">
+                                <img class="project-image" src="assets/img/tcno1.png"
+                                    alt="Captura de pantalla de la tienda TecnoCenter" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>Java 21</li>
+                                <li>Spring Boot</li>
+                                <li>PostgreSQL</li>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card project-card-reverse">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Learning Zone</h3>
+                            <p class="project-summary">
+                                Plataforma educativa para estudiantes de los grados 10.º y 11.º
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>Los estudiantes tenían acceso limitado a contenidos básicos del área de tecnología y a recursos actualizados.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Apoyar el aprendizaje con clases interactivas, actividades autoevaluadas y facilitar la enseñanza.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://github.com/CJE-TECHNOLOGIES-SAS/learning-zone"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/learn1.png|assets/img/learn2.png"
+                                data-project-name="Learning Zone">
+                                <img class="project-image" src="assets/img/learn1.png"
+                                    alt="Captura de pantalla de Learning Zone" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Python</li>
+                                <li>FastAPI</li>
+                                <li>MySQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Scanner Connector Polihc</h3>
+                            <p class="project-summary">
+                                Servicio backend que conecta escáneres de impresora y digitaliza documentos para su consulta.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>La documentación física ocupaba espacio y era difícil de organizar y encontrar.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Digitalizar y centralizar documentos para facilitar su búsqueda, organización y acceso.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://github.com/CamiloAndresV/scanner_connector_polihc_basic"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/poli1.png|assets/img/poli2.png"
+                                data-project-name="Scanner Connector PoliHC">
+                                <img class="project-image" src="assets/img/poli1.png"
+                                    alt="Captura de pantalla de Scanner Connector PoliHC" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>TWAIN</li>
+                                <li>OCR</li>
+                                <li>Tesseract</li>
+                                <li>Toshiba</li>
+                                <li>Savin</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card project-card-reverse">
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-6 project-copy">
+                            <h3 class="project-title">Colombia en un plato</h3>
+                            <p class="project-summary">
+                                Tienda en línea de platos típicos que destaca la identidad gastronómica de las regiones de Colombia.
+                            </p>
+
+                            <div class="project-detail">
+                                <h4>Problema</h4>
+                                <p>Había pocas opciones en línea para descubrir y comprar platos representativos de la gastronomía colombiana.</p>
+                            </div>
+                            <div class="project-detail">
+                                <h4>Impacto esperado</h4>
+                                <p>Dar visibilidad a los platos tradicionales y ofrecer una experiencia de compra más sencilla.</p>
+                            </div>
+
+                            <div class="project-actions">
+                                <a class="btn project-link" href="https://camiloandresv.github.io/Hackathon-1/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver demo <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                                <a class="btn project-link" href="https://github.com/CamiloAndresV/Hackathon-1"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Ver código <i class="bi bi-github" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 project-media">
+                            <div class="project-gallery" data-image-carousel
+                                data-images="assets/img/col1.png|assets/img/col2.png"
+                                data-project-name="Colombia en un plato">
+                                <img class="project-image" src="assets/img/col1.png"
+                                    alt="Captura de pantalla de Colombia en un plato" loading="lazy">
+                            </div>
+                            <ul class="project-tags" aria-label="Tecnologías utilizadas">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="project-quick-links">
+                <a class="btn btn-cv" href="#contacto">Contactar</a>
+                <a class="btn btn-cv" href="assets/docs/CVCamiloOspina.pdf" download>Descargar CV</a>
+            </div>
+        </section>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
