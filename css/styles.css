@@ -702,6 +702,109 @@
   padding-left: 0.15rem;
 }
 
+.education-section {
+  max-width: 1120px;
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+.education-panel {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2rem;
+}
+
+.education-column-title {
+  color: var(--text-main);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+}
+
+/* .academic-col {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.academic-col .education-card-list {
+  display: grid;
+  align-content: center;
+} */
+
+.certification-col {
+  border-left: 2px solid var(--border-subtle);
+}
+
+.education-card-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.education-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1rem;
+  background-color: var(--bg-accent);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.9rem;
+}
+
+.education-icon {
+  display: grid;
+  flex: 0 0 2.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  background-color: var(--bg-surface);
+  border-radius: 0.6rem;
+  color: var(--text-main);
+  font-size: 1.2rem;
+}
+
+.education-card-content {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.education-card h4,
+.education-card-title {
+  display: block;
+  color: var(--text-main);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 0.35rem;
+}
+
+.education-provider,
+.education-date {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin: 0 0 0.3rem;
+}
+
+.education-status {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50px;
+  color: var(--text-main);
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
 @keyframes stack-scroll {
   to {
     transform: translateX(-50%);
@@ -756,6 +859,11 @@
   }
 
   .experience-section {
+    padding-top: 1rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .education-section {
     padding-top: 1rem;
     padding-bottom: 3.5rem;
   }
