@@ -8,9 +8,6 @@ Portafolio personal de **Camilo Andrés Ospina**, desarrollador de software con 
 - Información sobre mi perfil, experiencia y formación.
 - Tecnologías con las que trabajo: Java, Spring Boot, Python, FastAPI, PostgreSQL, Docker y Google Cloud.
 - Formas de contactarme y encontrarme en GitHub y LinkedIn.
-🖼️ **Diseño en Figma: ** [Figma](https://www.figma.com/design/0JJDOwCoI6atOJhTSx0au6/Portafolio-Camilo-Andr%C3%A9s?node-id=0-1&t=Gsvn1bjZCa1vaDIl-1)
-
----
 
 ## Tecnologías del sitio
 
@@ -20,6 +17,9 @@ Portafolio personal de **Camilo Andrés Ospina**, desarrollador de software con 
 
 ## Demostración desplegada
 
+🖼️ **Diseño en Figma:** [Figma](https://www.figma.com/design/0JJDOwCoI6atOJhTSx0au6/Portafolio-Camilo-Andr%C3%A9s?node-id=0-1&t=Gsvn1bjZCa1vaDIl-1)
+
+🚀 **web en Vercel:** [Portafolio](https://portfolio-web-teal-six.vercel.app)
 
 
 ## Estructura
