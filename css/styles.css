@@ -322,12 +322,190 @@
   font-weight: 600;
 }
 
-.project-quick-links {
+.about-section {
+  max-width: 1120px;
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+.about-panel {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2rem;
+}
+
+.about-points {
+  overflow: hidden;
+  background-color: var(--bg-accent);
+  border-radius: 1rem;
+}
+
+.about-point {
+  padding: 1.25rem;
+}
+
+.about-point + .about-point {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-point h3 {
+  color: var(--text-main);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.about-point p {
+  color: var(--text-main);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.profile-card-shell {
+  padding: 0.45rem;
+  background-color: var(--bg-main);
+  border: 2px solid var(--bg-accent);
+  border-radius: 1.1rem;
+}
+
+.profile-card {
+  overflow: hidden;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.profile-card-header,
+.profile-card-footer {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
   gap: 0.75rem;
-  margin-top: 2rem;
+  padding: 0.75rem 1rem;
+}
+
+.profile-card-header {
+  background-color: var(--text-muted);
+  color: var(--bg-main);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.profile-card-id {
+  white-space: nowrap;
+}
+
+.profile-card-body {
+  display: grid;
+  grid-template-columns: minmax(5rem, 0.7fr) minmax(0, 1.8fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.profile-details {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.profile-details div {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, 0.7fr) minmax(0, 1.3fr);
+  gap: 0.5rem;
+}
+
+.profile-details dt {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.profile-details dd {
+  color: var(--text-main);
+  font-size: 0.8rem;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.profile-card-footer {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.profile-card-footer a {
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+.profile-card-footer a:hover,
+.profile-card-footer a:focus-visible {
+  color: var(--text-highlight);
+  text-decoration: underline;
+}
+
+.about-stack {
+  margin-top: 1.5rem;
+}
+
+.about-stack h3 {
+  color: var(--text-main);
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.about-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.about-stack-grid li {
+  display: flex;
+  min-width: 0;
+  min-height: 4.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.25rem;
+  background-color: var(--bg-accent);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  text-align: center;
+}
+
+.about-stack-grid img,
+.about-stack-grid i {
+  width: 1.75rem;
+  height: 1.75rem;
+  color: var(--text-main);
+  font-size: 1.75rem;
+  object-fit: contain;
 }
 
 @keyframes stack-scroll {
@@ -378,6 +556,11 @@
     order: 1;
   }
 
+  .about-section {
+    padding-top: 1rem;
+    padding-bottom: 3.5rem;
+  }
+
   .block-item {
     border-left: none;
     text-align: center;
@@ -396,6 +579,31 @@
   .projects-section {
     padding-top: 3.5rem;
     padding-bottom: 3.5rem;
+  }
+
+  .profile-card-body {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  .profile-card-header,
+  .profile-card-footer {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .profile-details div {
+    grid-template-columns: minmax(4rem, 0.7fr) minmax(0, 1.3fr);
+    gap: 0.35rem;
+  }
+
+  .profile-details dt {
+    font-size: 0.7rem;
+  }
+
+  .profile-details dd {
+    font-size: 0.72rem;
   }
 
   .hero-description {
